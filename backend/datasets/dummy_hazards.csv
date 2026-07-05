@@ -1,0 +1,8 @@
+id,latitude,longitude,type,description,severity
+1,18.5240,73.8520,Waterlogging,2 feet water near Shivaji Nagar bridge traffic slow,High
+2,18.5180,73.8590,Road Blocked,Tree fallen on FC road near college gate,Medium
+3,18.5290,73.8450,Vehicle Stuck,Car broken down in flooded pothole send help,High
+4,18.5320,73.8610,Power Cut,No electricity in Sector 4 since heavy rain started,Low
+5,18.5150,73.8400,Evacuation,Water entering ground floor shops near Mutha river side,Critical
+6,18.5400,73.8500,Accident,Two bikes slipped due to heavy water flow,Medium
+7,18.5220,73.8650,Waterlogging,Pune Station road completely blocked by water,High

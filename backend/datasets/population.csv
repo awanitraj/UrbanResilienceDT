@@ -1,0 +1,251 @@
+zone_id,zone_name,total_population,density_per_sq_km,risk_category
+Z1,City Sector 1,22403,4454,Low
+Z2,City Sector 2,159306,21806,Very High
+Z3,City Sector 3,109212,14586,High
+Z4,City Sector 4,130881,54880,Very High
+Z5,City Sector 5,97353,9584,Moderate
+Z6,City Sector 6,68633,4895,Low
+Z7,City Sector 7,187241,13488,High
+Z8,City Sector 8,77585,6748,Moderate
+Z9,City Sector 9,24051,2662,Low
+Z10,City Sector 10,138915,61106,Very High
+Z11,City Sector 11,138706,16039,High
+Z12,City Sector 12,205000,17551,High
+Z13,City Sector 13,194086,21536,Very High
+Z14,City Sector 14,222540,25509,Very High
+Z15,City Sector 15,102828,37185,Very High
+Z16,City Sector 16,67638,5728,Moderate
+Z17,City Sector 17,178729,15127,High
+Z18,City Sector 18,229754,29621,Very High
+Z19,City Sector 19,147452,12744,High
+Z20,City Sector 20,113079,11344,High
+Z21,City Sector 21,106408,13317,High
+Z22,City Sector 22,131254,38659,Very High
+Z23,City Sector 23,207634,51302,Very High
+Z24,City Sector 24,46560,8903,Moderate
+Z25,City Sector 25,126220,9096,Moderate
+Z26,City Sector 26,198197,13690,High
+Z27,City Sector 27,117476,12860,High
+Z28,City Sector 28,161544,60361,Very High
+Z29,City Sector 29,193190,68841,Very High
+Z30,City Sector 30,128619,21068,Very High
+Z31,City Sector 31,216092,32481,Very High
+Z32,City Sector 32,157900,38093,Very High
+Z33,City Sector 33,162611,44112,Very High
+Z34,City Sector 34,232165,22560,Very High
+Z35,City Sector 35,61781,9650,Moderate
+Z36,City Sector 36,141721,17902,High
+Z37,City Sector 37,124944,10563,High
+Z38,City Sector 38,158845,19680,High
+Z39,City Sector 39,82345,10157,High
+Z40,City Sector 40,128353,15694,High
+Z41,City Sector 41,95846,7529,Moderate
+Z42,City Sector 42,95496,35691,Very High
+Z43,City Sector 43,77427,10451,High
+Z44,City Sector 44,200165,87064,Very High
+Z45,City Sector 45,143705,15942,High
+Z46,City Sector 46,162759,11582,High
+Z47,City Sector 47,159248,32676,Very High
+Z48,City Sector 48,171314,37136,Very High
+Z49,City Sector 49,88120,25618,Very High
+Z50,City Sector 50,113035,13851,High
+Z51,City Sector 51,142455,28637,Very High
+Z52,City Sector 52,159254,11455,High
+Z53,City Sector 53,83417,8393,Moderate
+Z54,City Sector 54,97522,23685,Very High
+Z55,City Sector 55,25165,3243,Low
+Z56,City Sector 56,219261,31458,Very High
+Z57,City Sector 57,62652,9175,Moderate
+Z58,City Sector 58,68838,6320,Moderate
+Z59,City Sector 59,193106,45439,Very High
+Z60,City Sector 60,98628,9413,Moderate
+Z61,City Sector 61,41230,7864,Moderate
+Z62,City Sector 62,78796,10251,High
+Z63,City Sector 63,210339,50223,Very High
+Z64,City Sector 64,225943,25835,Very High
+Z65,City Sector 65,184434,18670,High
+Z66,City Sector 66,129697,9905,Moderate
+Z67,City Sector 67,152148,13872,High
+Z68,City Sector 68,85317,10624,High
+Z69,City Sector 69,50930,3925,Low
+Z70,City Sector 70,39375,5921,Moderate
+Z71,City Sector 71,118537,14533,High
+Z72,City Sector 72,102322,8352,Moderate
+Z73,City Sector 73,180870,60509,Very High
+Z74,City Sector 74,186343,21002,Very High
+Z75,City Sector 75,158990,31302,Very High
+Z76,City Sector 76,30820,4279,Low
+Z77,City Sector 77,34561,3639,Low
+Z78,City Sector 78,45273,8833,Moderate
+Z79,City Sector 79,187593,33347,Very High
+Z80,City Sector 80,151788,68984,Very High
+Z81,City Sector 81,191056,25797,Very High
+Z82,City Sector 82,210605,28412,Very High
+Z83,City Sector 83,23919,2337,Low
+Z84,City Sector 84,15379,2952,Low
+Z85,City Sector 85,178855,15443,High
+Z86,City Sector 86,230085,43525,Very High
+Z87,City Sector 87,184565,36742,Very High
+Z88,City Sector 88,218298,15566,High
+Z89,City Sector 89,26595,2906,Low
+Z90,City Sector 90,210426,29106,Very High
+Z91,City Sector 91,69069,12151,High
+Z92,City Sector 92,112049,10266,High
+Z93,City Sector 93,204652,94085,Very High
+Z94,City Sector 94,246907,106765,Very High
+Z95,City Sector 95,195092,29166,Very High
+Z96,City Sector 96,222470,19030,High
+Z97,City Sector 97,148224,17125,High
+Z98,City Sector 98,37450,2581,Low
+Z99,City Sector 99,225342,110156,Very High
+Z100,City Sector 100,237454,20526,Very High
+Z101,City Sector 101,37490,11381,High
+Z102,City Sector 102,110294,21090,Very High
+Z103,City Sector 103,21680,1706,Low
+Z104,City Sector 104,88554,8802,Moderate
+Z105,City Sector 105,240142,20247,Very High
+Z106,City Sector 106,204830,14197,High
+Z107,City Sector 107,91131,12854,High
+Z108,City Sector 108,114203,39369,Very High
+Z109,City Sector 109,94366,32230,Very High
+Z110,City Sector 110,199828,13855,High
+Z111,City Sector 111,240943,20862,Very High
+Z112,City Sector 112,230173,107102,Very High
+Z113,City Sector 113,145569,51420,Very High
+Z114,City Sector 114,96045,11800,High
+Z115,City Sector 115,149520,53067,Very High
+Z116,City Sector 116,41845,7682,Moderate
+Z117,City Sector 117,142449,18650,High
+Z118,City Sector 118,42672,2953,Low
+Z119,City Sector 119,219322,44944,Very High
+Z120,City Sector 120,58438,3930,Low
+Z121,City Sector 121,20032,6617,Moderate
+Z122,City Sector 122,64190,6217,Moderate
+Z123,City Sector 123,148004,11689,High
+Z124,City Sector 124,125728,8683,Moderate
+Z125,City Sector 125,45249,3320,Low
+Z126,City Sector 126,28873,4508,Low
+Z127,City Sector 127,71267,4775,Low
+Z128,City Sector 128,153636,13285,High
+Z129,City Sector 129,193484,22049,Very High
+Z130,City Sector 130,130072,22891,Very High
+Z131,City Sector 131,38162,4562,Low
+Z132,City Sector 132,236989,17999,High
+Z133,City Sector 133,135294,9469,Moderate
+Z134,City Sector 134,88377,7553,Moderate
+Z135,City Sector 135,73497,6189,Moderate
+Z136,City Sector 136,53323,9783,Moderate
+Z137,City Sector 137,72417,6577,Moderate
+Z138,City Sector 138,183917,23823,Very High
+Z139,City Sector 139,190659,16633,High
+Z140,City Sector 140,119317,14363,High
+Z141,City Sector 141,18882,2641,Low
+Z142,City Sector 142,123321,9113,Moderate
+Z143,City Sector 143,163356,74673,Very High
+Z144,City Sector 144,215289,39861,Very High
+Z145,City Sector 145,146616,24091,Very High
+Z146,City Sector 146,197155,13585,High
+Z147,City Sector 147,126828,18131,High
+Z148,City Sector 148,218861,36547,Very High
+Z149,City Sector 149,159680,12452,High
+Z150,City Sector 150,188662,15961,High
+Z151,City Sector 151,124394,13939,High
+Z152,City Sector 152,108605,10922,High
+Z153,City Sector 153,157788,19269,High
+Z154,City Sector 154,163213,31346,Very High
+Z155,City Sector 155,101399,14518,High
+Z156,City Sector 156,216511,33561,Very High
+Z157,City Sector 157,40950,7089,Moderate
+Z158,City Sector 158,102015,25920,Very High
+Z159,City Sector 159,128977,20602,Very High
+Z160,City Sector 160,166219,11554,High
+Z161,City Sector 161,83381,14881,High
+Z162,City Sector 162,68956,18950,High
+Z163,City Sector 163,133488,16291,High
+Z164,City Sector 164,220434,14895,High
+Z165,City Sector 165,230329,24978,Very High
+Z166,City Sector 166,233271,21773,Very High
+Z167,City Sector 167,169683,18093,High
+Z168,City Sector 168,213704,27985,Very High
+Z169,City Sector 169,145489,12906,High
+Z170,City Sector 170,246450,19462,High
+Z171,City Sector 171,166356,17329,High
+Z172,City Sector 172,36845,2492,Low
+Z173,City Sector 173,147036,34562,Very High
+Z174,City Sector 174,112591,41008,Very High
+Z175,City Sector 175,158658,23377,Very High
+Z176,City Sector 176,203900,77503,Very High
+Z177,City Sector 177,52152,4282,Low
+Z178,City Sector 178,201456,70990,Very High
+Z179,City Sector 179,83498,7121,Moderate
+Z180,City Sector 180,36659,5404,Moderate
+Z181,City Sector 181,214626,34593,Very High
+Z182,City Sector 182,26268,1884,Low
+Z183,City Sector 183,43088,12465,High
+Z184,City Sector 184,231648,94522,Very High
+Z185,City Sector 185,127295,13657,High
+Z186,City Sector 186,193030,22736,Very High
+Z187,City Sector 187,123826,9815,Moderate
+Z188,City Sector 188,51294,5151,Moderate
+Z189,City Sector 189,97847,6901,Moderate
+Z190,City Sector 190,86915,12584,High
+Z191,City Sector 191,36701,3656,Low
+Z192,City Sector 192,115851,55058,Very High
+Z193,City Sector 193,70820,11907,High
+Z194,City Sector 194,48470,13722,High
+Z195,City Sector 195,171078,15076,High
+Z196,City Sector 196,169057,15292,High
+Z197,City Sector 197,105276,16432,High
+Z198,City Sector 198,229376,21639,Very High
+Z199,City Sector 199,46820,12827,High
+Z200,City Sector 200,186591,18592,High
+Z201,City Sector 201,34115,8601,Moderate
+Z202,City Sector 202,206872,36772,Very High
+Z203,City Sector 203,137555,16802,High
+Z204,City Sector 204,13524,2450,Low
+Z205,City Sector 205,183487,15869,High
+Z206,City Sector 206,141879,37973,Very High
+Z207,City Sector 207,243151,23081,Very High
+Z208,City Sector 208,217304,28358,Very High
+Z209,City Sector 209,171265,24398,Very High
+Z210,City Sector 210,160827,45358,Very High
+Z211,City Sector 211,209148,22250,Very High
+Z212,City Sector 212,145939,24225,Very High
+Z213,City Sector 213,54128,3818,Low
+Z214,City Sector 214,81187,12044,High
+Z215,City Sector 215,235688,59043,Very High
+Z216,City Sector 216,133374,16334,High
+Z217,City Sector 217,37841,16283,High
+Z218,City Sector 218,193597,28861,Very High
+Z219,City Sector 219,217935,23679,Very High
+Z220,City Sector 220,162135,24467,Very High
+Z221,City Sector 221,104286,11696,High
+Z222,City Sector 222,132903,13956,High
+Z223,City Sector 223,182645,16975,High
+Z224,City Sector 224,234248,107061,Very High
+Z225,City Sector 225,179211,26071,Very High
+Z226,City Sector 226,137973,12892,High
+Z227,City Sector 227,98164,6573,Moderate
+Z228,City Sector 228,238912,22248,Very High
+Z229,City Sector 229,120908,12557,High
+Z230,City Sector 230,11967,1024,Low
+Z231,City Sector 231,120816,9499,Moderate
+Z232,City Sector 232,119236,31114,Very High
+Z233,City Sector 233,228777,16116,High
+Z234,City Sector 234,92978,39250,Very High
+Z235,City Sector 235,78995,8613,Moderate
+Z236,City Sector 236,52314,9262,Moderate
+Z237,City Sector 237,86049,6248,Moderate
+Z238,City Sector 238,59648,4437,Low
+Z239,City Sector 239,129009,11654,High
+Z240,City Sector 240,50970,3499,Low
+Z241,City Sector 241,238190,20773,Very High
+Z242,City Sector 242,95352,34239,Very High
+Z243,City Sector 243,91993,6635,Moderate
+Z244,City Sector 244,140413,20358,Very High
+Z245,City Sector 245,212217,45377,Very High
+Z246,City Sector 246,139912,15312,High
+Z247,City Sector 247,79733,17636,High
+Z248,City Sector 248,196572,15084,High
+Z249,City Sector 249,176564,12410,High
+Z250,City Sector 250,142780,10819,High
